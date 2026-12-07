@@ -25,6 +25,7 @@ _____
 
 
 ## Articles:
+- <span style="font-family: 'Noto Serif Bengali', রুদ্ধকারার মুক্ত স্বরাজ, Robbar.in, Dec 6th, 2026 </span> [![](https://img.shields.io/badge/E_paper-black?)](https://robbar.in/book-review/pather-dabi-sarat-chandras-revolutionary-vision/pid/76427/)
 - <span style="font-family: 'Noto Serif Bengali', serif;">100 years of the Claim, The Statesman, Nov 5th 2026, p. 11 (Literary; Kol p. 13)</span> [![](https://img.shields.io/badge/E_paper-black?)](https://epaper.thestatesman.com/reader/4217555/Mumbai-The-Statesman/05-11-2026/page/11/2/rw)
 - <span style="font-family: 'Noto Serif Bengali', serif;">পৃথিবীর মানচিত্র বদলে যাচ্ছে?, Ei Samay, Oct 4th 2026, p. 8</span> [![](https://img.shields.io/badge/E_paper-black?)](https://epaper.eisamay.com/) [![](https://img.shields.io/badge/Web-black?)](https://eisamay.com/editorial/world-map-related-article-in-ei-samay-editorial-by-anamitra-biswas/200550976.cms)
 - <span style="font-family: 'Noto Serif Bengali', serif;">‘ব্যাঘ্রশাবক’ শ্যামাপ্রসাদ ও বাঙালির ভাষা, Uttarbanga Sambad, Sep 15th 2026, p. 6</span> [![](https://img.shields.io/badge/E_paper-black?)](https://uttarbangasambad.in/) [![](https://img.shields.io/badge/Web-black?)](https://uttarbangasambad.com/shyama-prasad-mookerjee-education-bengali-language-politics/)
